@@ -1,5 +1,5 @@
 Welcome to the Trabajo-OnBoarding wiki!
-`
+```
 [
         {
             "name" : "My first list",
@@ -12,4 +12,4 @@ Welcome to the Trabajo-OnBoarding wiki!
             "public" : false
         }
     ]
-`
+```
